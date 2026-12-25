@@ -1,0 +1,6 @@
+{
+  "name": "حوری‌واژه",
+  "description": "بازی فارسی اتصال حروف و جدول کلمات با ۵۰ فصل و ۵۰۰۰ مرحله",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

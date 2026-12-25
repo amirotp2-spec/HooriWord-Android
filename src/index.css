@@ -1,0 +1,225 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #10152D;
+  --color-on-surface: #F7F4FF;
+  --color-surface-container-low: #151A32;
+  --color-surface-container: #2A2F48;
+  --color-surface-container-high: #352562;
+  --color-on-surface-variant: #A9AEC8;
+  --color-primary: #35D9C5;
+  --color-on-primary: #00201C;
+  --color-primary-container: #005048;
+  --color-on-primary-container: #B4FFF1;
+  --color-secondary: #30205D;
+  --color-on-secondary: #F7F4FF;
+  --color-secondary-container: #4C3D7A;
+  --color-on-secondary-container: #E8DDFF;
+  --color-tertiary: #FFC857;
+  --color-on-tertiary: #261900;
+  --color-tertiary-container: #5D4200;
+  --color-on-tertiary-container: #FFDEA4;
+  --color-outline: #414560;
+  --color-outline-variant: #2A2F48;
+  --color-error: #FF897D;
+  --color-on-error: #410002;
+  --color-success: #35D9C5;
+  --color-on-success: #00201C;
+  --color-tile-face: #F7F4FF;
+  --color-on-tile-face: #10152D;
+  --color-tile-edge: #A5A9C9;
+
+  --font-display: "Vazirmatn", system-ui, sans-serif;
+  --font-headline: "Vazirmatn", system-ui, sans-serif;
+  --font-title: "Vazirmatn", system-ui, sans-serif;
+  --font-body: "Vazirmatn", system-ui, sans-serif;
+  --font-label: "Vazirmatn", system-ui, sans-serif;
+
+  --radius-sm: 8px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 16px;
+}
+
+@layer base {
+  html {
+    background-color: #10152D;
+    color: #F7F4FF;
+    font-family: "Vazirmatn", system-ui, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  a {
+    touch-action: manipulation;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.icon-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+@keyframes cell-pop {
+  0% {
+    transform: scale(0.72);
+    opacity: 0.4;
+  }
+  65% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes gentle-shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px);
+  }
+  40% {
+    transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+@keyframes sheet-up {
+  from {
+    transform: translateY(32px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes toast-pop {
+  0% {
+    transform: translateY(10px) scale(0.96);
+    opacity: 0;
+  }
+  12% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  82% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-6px) scale(0.98);
+    opacity: 0;
+  }
+}
+
+.animate-cell-pop {
+  animation: cell-pop 240ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+.animate-gentle-shake {
+  animation: gentle-shake 320ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.animate-sheet-up {
+  animation: sheet-up 260ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+.animate-fade-in {
+  animation: fade-in 260ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+.animate-float-slow {
+  animation: float-slow 3.6s ease-in-out infinite;
+}
+
+.animate-toast-pop {
+  animation: toast-pop 1900ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+html.reduce-motion *,
+html.reduce-motion *::before,
+html.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-cell-pop,
+  .animate-gentle-shake,
+  .animate-sheet-up,
+  .animate-fade-in {
+    animation: none !important;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #10152D;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A2F48;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #414560;
+}

@@ -1,0 +1,214 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحه بازی — حوری‌واژه</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f0bef13ec1228938===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#10152D',
+        'on-surface': '#F7F4FF',
+        'surface-container-low': '#151A32',
+        'surface-container': '#2A2F48',
+        'surface-container-high': '#352562',
+        'on-surface-variant': '#A9AEC8',
+        'primary': '#35D9C5',
+        'on-primary': '#00201C',
+        'primary-container': '#005048',
+        'on-primary-container': '#B4FFF1',
+        'secondary': '#30205D',
+        'on-secondary': '#F7F4FF',
+        'secondary-container': '#4C3D7A',
+        'on-secondary-container': '#E8DDFF',
+        'tertiary': '#FFC857',
+        'on-tertiary': '#261900',
+        'tertiary-container': '#5D4200',
+        'on-tertiary-container': '#FFDEA4',
+        'outline': '#414560',
+        'outline-variant': '#2A2F48',
+        'error': '#FF897D',
+        'on-error': '#410002',
+        'success': '#35D9C5',
+        'on-success': '#00201C',
+        'tile-face': '#F7F4FF',
+        'on-tile-face': '#10152D',
+        'tile-edge': '#A5A9C9',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'tile-tap': '100ms',
+        'grid-fill': '220ms',
+        'sheet-enter': '260ms',
+        'welcome-reveal': '1500ms',
+      },
+      transitionDelay: {
+        'tile-tap': '0ms',
+        'grid-fill': '0ms',
+        'sheet-enter': '0ms',
+        'welcome-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'tile-tap': 'ease-out',
+        'grid-fill': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'welcome-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body overflow-x-hidden">
+  <div class="min-h-screen w-full mx-auto bg-surface flex flex-col justify-between px-page-margin py-gutter-lg gap-gutter-md">
+    <!-- 1. Top bar: back, level number, coin balance -->
+    <header class="flex items-center justify-between gap-gutter-sm">
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="بازگشت" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container text-on-surface border border-outline">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_forward</span>
+      </button>
+
+      <div class="text-center">
+        <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">مرحله ۱</h1>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">باغ بهار • ۱ از ۳ کلمه</p>
+      </div>
+
+      <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-tertiary text-tertiary font-label">
+        <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">stars</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">۱۲۰</span>
+      </span>
+    </header>
+
+    <!-- 2. Crossword-style grid of letter cells (RTL valid intersections: بار، ران، ناب) -->
+    <section aria-label="جدول کلمات" class="flex-1 flex items-center justify-center py-gutter-md">
+      <div class="grid grid-cols-5 gap-gutter-sm p-gutter-lg rounded-xl bg-surface-container-low border border-outline">
+        <!-- Row 0: ب ا ر (solved) + 2 empty spacer cells -->
+        <div class="w-12 h-12 rounded-sm bg-primary text-on-primary border-b-4 border-primary-container flex items-center justify-center font-headline text-title-lg">ب</div>
+        <div class="w-12 h-12 rounded-sm bg-primary text-on-primary border-b-4 border-primary-container flex items-center justify-center font-headline text-title-lg">ا</div>
+        <div class="w-12 h-12 rounded-sm bg-primary text-on-primary border-b-4 border-primary-container flex items-center justify-center font-headline text-title-lg">ر</div>
+        <div class="w-12 h-12"></div>
+        <div class="w-12 h-12"></div>
+
+        <!-- Row 1: empty, empty, ا (empty cell for ران), empty, empty -->
+        <div class="w-12 h-12"></div>
+        <div class="w-12 h-12"></div>
+        <div class="w-12 h-12 rounded-sm bg-surface-container border-2 border-outline flex items-center justify-center font-headline text-title-lg text-on-surface"></div>
+        <div class="w-12 h-12"></div>
+        <div class="w-12 h-12"></div>
+
+        <!-- Row 2: empty, empty, ن (empty), ا (empty), ب (empty) for ناب -->
+        <div class="w-12 h-12"></div>
+        <div class="w-12 h-12"></div>
+        <div class="w-12 h-12 rounded-sm bg-surface-container border-2 border-outline flex items-center justify-center font-headline text-title-lg text-on-surface"></div>
+        <div class="w-12 h-12 rounded-sm bg-surface-container border-2 border-outline flex items-center justify-center font-headline text-title-lg text-on-surface"></div>
+        <div class="w-12 h-12 rounded-sm bg-surface-container border-2 border-outline flex items-center justify-center font-headline text-title-lg text-on-surface"></div>
+      </div>
+    </section>
+
+    <!-- 3. Current word preview -->
+    <div class="flex flex-col items-center gap-gutter-sm">
+      <div class="min-h-[48px] min-w-[140px] px-gutter-xl py-gutter-sm rounded-full bg-secondary border border-tertiary flex items-center justify-center">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-tertiary">ران</span>
+      </div>
+    </div>
+
+    <!-- 4. Circular scrambled letter wheel with active drag path -->
+    <section aria-label="دایره حروف" class="relative w-64 h-64 mx-auto flex items-center justify-center">
+      <!-- Wheel housing -->
+      <div class="absolute inset-0 rounded-full bg-secondary/80 border-2 border-secondary-container"></div>
+
+      <!-- Smooth SVG connection line between selected tiles: ر -> ا -> ن -->
+      <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 256 256" fill="none" aria-hidden="true">
+        <polyline points="128,44 206,128 128,212" stroke="#FFC857" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"></polyline>
+      </svg>
+
+      <!-- Top tile: ر (selected) -->
+      <button type="button" class="absolute top-3 left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-tertiary text-on-tertiary border-b-4 border-tertiary-container flex items-center justify-center font-headline text-headline-md">
+        ر
+      </button>
+
+      <!-- Right tile: ا (selected) -->
+      <button type="button" class="absolute top-1/2 right-3 -translate-y-1/2 w-16 h-16 rounded-full bg-tertiary text-on-tertiary border-b-4 border-tertiary-container flex items-center justify-center font-headline text-headline-md">
+        ا
+      </button>
+
+      <!-- Bottom tile: ن (selected) -->
+      <button type="button" class="absolute bottom-3 left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-tertiary text-on-tertiary border-b-4 border-tertiary-container flex items-center justify-center font-headline text-headline-md">
+        ن
+      </button>
+
+      <!-- Left tile: ب (unselected 3D tactile tile) -->
+      <button type="button" class="absolute top-1/2 left-3 -translate-y-1/2 w-16 h-16 rounded-full bg-tile-face text-on-tile-face border-b-4 border-tile-edge flex items-center justify-center font-headline text-headline-md">
+        ب
+      </button>
+    </section>
+
+    <!-- 5. Controls: Submit (accessibility), Shuffle, Clear, Hint -->
+    <footer class="flex flex-col gap-gutter-sm">
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-primary text-on-primary border-b-4 border-primary-container font-label">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">ثبت کلمه</span>
+      </button>
+
+      <div class="grid grid-cols-3 gap-gutter-sm">
+        <button type="button" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-sm rounded-md bg-surface-container text-on-surface border border-outline">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shuffle</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">به‌هم‌ریختن حروف</span>
+        </button>
+
+        <button type="button" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-sm rounded-md bg-surface-container text-on-surface border border-outline">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">backspace</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">پاک کردن</span>
+        </button>
+
+        <button type="button" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-sm rounded-md bg-tertiary text-on-tertiary border-b-4 border-tertiary-container">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lightbulb</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">راهنما</span>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>برگه راهنما — حوری‌واژه</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f0bef13ec1228938===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#10152D',
+        'on-surface': '#F7F4FF',
+        'surface-container-low': '#151A32',
+        'surface-container': '#2A2F48',
+        'surface-container-high': '#352562',
+        'on-surface-variant': '#A9AEC8',
+        'primary': '#35D9C5',
+        'on-primary': '#00201C',
+        'primary-container': '#005048',
+        'on-primary-container': '#B4FFF1',
+        'secondary': '#30205D',
+        'on-secondary': '#F7F4FF',
+        'secondary-container': '#4C3D7A',
+        'on-secondary-container': '#E8DDFF',
+        'tertiary': '#FFC857',
+        'on-tertiary': '#261900',
+        'tertiary-container': '#5D4200',
+        'on-tertiary-container': '#FFDEA4',
+        'outline': '#414560',
+        'outline-variant': '#2A2F48',
+        'error': '#FF897D',
+        'on-error': '#410002',
+        'success': '#35D9C5',
+        'on-success': '#00201C',
+        'tile-face': '#F7F4FF',
+        'on-tile-face': '#10152D',
+        'tile-edge': '#A5A9C9',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'tile-tap': '100ms',
+        'grid-fill': '220ms',
+        'sheet-enter': '260ms',
+        'welcome-reveal': '1500ms',
+      },
+      transitionDelay: {
+        'tile-tap': '0ms',
+        'grid-fill': '0ms',
+        'sheet-enter': '0ms',
+        'welcome-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'tile-tap': 'ease-out',
+        'grid-fill': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'welcome-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body overflow-x-hidden">
+  <div class="relative min-h-screen w-full mx-auto bg-surface flex flex-col justify-end overflow-hidden">
+    <!-- Dimmed Gameplay backdrop -->
+    <div class="absolute inset-0 px-page-margin py-gutter-lg opacity-30 pointer-events-none flex flex-col justify-between" aria-hidden="true">
+      <div class="flex items-center justify-between">
+        <div class="w-11 h-11 rounded-full bg-surface-container"></div>
+        <div class="h-6 w-24 rounded-full bg-surface-container"></div>
+        <div class="h-8 w-16 rounded-full bg-surface-container"></div>
+      </div>
+      <div class="grid grid-cols-3 gap-gutter-sm mx-auto">
+        <div class="w-12 h-12 rounded-sm bg-primary"></div>
+        <div class="w-12 h-12 rounded-sm bg-primary"></div>
+        <div class="w-12 h-12 rounded-sm bg-primary"></div>
+      </div>
+      <div class="w-56 h-56 rounded-full bg-secondary mx-auto mb-gutter-xl"></div>
+    </div>
+
+    <!-- Bottom Sheet: راهنما -->
+    <section role="dialog" aria-labelledby="hint-sheet-title" class="relative z-10 w-full rounded-t-xl bg-surface-container border-t-2 border-outline px-gutter-xl pt-gutter-md pb-gutter-xl flex flex-col gap-gutter-lg">
+      <!-- Drag handle -->
+      <div class="w-12 h-1.5 rounded-full bg-outline mx-auto" aria-hidden="true"></div>
+
+      <header class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-md bg-tertiary-container text-tertiary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">lightbulb</span>
+          </div>
+          <div>
+            <h1 id="hint-sheet-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">راهنما</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">موجودی فعلی: ۱۲۰ سکه</p>
+          </div>
+        </div>
+
+        <button type="button" aria-label="بستن" class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <!-- Hint Options -->
+      <div class="flex flex-col gap-gutter-md">
+        <!-- Option 1: Reveal one letter (20 coins) -->
+        <button type="button" class="w-full rounded-lg bg-surface-container-high p-gutter-lg border border-outline flex items-center justify-between gap-gutter-md text-right">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">abc</span>
+            </div>
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">نمایش یک حرف</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">یک خانه خالی از جدول را روشن می‌کند</p>
+            </div>
+          </div>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-tertiary text-on-tertiary font-label text-label-md tabular-nums shrink-0">
+            ۲۰ سکه
+          </span>
+        </button>
+
+        <!-- Option 2: Reveal one full word (60 coins) -->
+        <button type="button" class="w-full rounded-lg bg-surface-container-high p-gutter-lg border border-tertiary/50 flex items-center justify-between gap-gutter-md text-right">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-12 h-12 rounded-md bg-secondary text-tertiary flex items-center justify-center border border-tertiary/40">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">auto_fix_high</span>
+            </div>
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">نمایش یک کلمه</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-balance">یک کلمه کامل را در جدول پیدا می‌کند</p>
+            </div>
+          </div>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-tertiary text-on-tertiary font-label text-label-md tabular-nums shrink-0">
+            ۶۰ سکه
+          </span>
+        </button>
+      </div>
+    </section>
+  </div>
+
+
+</body></html>
